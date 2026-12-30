@@ -1,5 +1,5 @@
-import { CLAIMS, GOLD, goldRoots } from '../src/data.js';
-import { analyse, summary, wilcoxon, kappa, susScore } from '../src/engine.js';
+import { CLAIMS, GOLD, goldRoots } from './data.js';
+import { analyse, summary, wilcoxon, kappa, susScore } from './engine.js';
 let v = 0, r = 0, e = 0, N = 0, mis = 0, cl = 0;
 for (const c of CLAIMS) {
   const a = analyse(c.text, c.news.map(({ gold, ...x }) => x));

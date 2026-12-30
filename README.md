@@ -12,11 +12,11 @@ Türkçe bir iddianın kaç haberde geçtiğini değil, kaç bağımsız kaynağ
     npm run build   # dist/index.html
 
 ## Dosyalar
-- `src/engine.js`: köken bulma, karar kuralı, atıf kontrolü, istatistik
-- `src/data.js`: 20 kurgu iddia, elle verilen köken etiketleri, test sırası, geçici ölçek maddeleri
-- `src/ui.jsx`: kaynak haritası, haber kartı, ölçek, iddia sayfası
-- `src/session.jsx`: katılımcı oturumu (T2, T3, SUS)
-- `src/research.jsx`, `src/results.js`: T1 denetimi, ikinci kodlayıcı, sonuçlar, CSV
+- `engine.js`: köken bulma, karar kuralı, atıf kontrolü, istatistik
+- `data.js`: 20 kurgu iddia, önceden verilen köken etiketleri, test sırası, geçici ölçek maddeleri
+- `ui.jsx`: kaynak haritası, haber kartı, ölçek, iddia sayfası
+- `session.jsx`: katılımcı oturumu (T2, T3, SUS)
+- `research.jsx`, `results.js`: T1 denetimi, ikinci kodlayıcı, sonuçlar, CSV
 
 ## Sınırlar
 Çözümleyici kural tabanlıdır, dil modeli kullanmaz ve haberleri internetten toplamaz. Eşikler (`LIMITS`) bu 20 örnek üzerinde ayarlanmıştır; T1 oranı gerçek haberlerdeki başarıyı göstermez.
